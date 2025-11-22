@@ -1,0 +1,5 @@
+21/11/2025
+    >>SQL Revision till now what happened in the class
+    >>Python Revision 
+    >>Clarity about Database Connectivity (PDBC)
+    >>Start to learn React.js 
